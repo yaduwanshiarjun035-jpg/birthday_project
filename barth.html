@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Best Friend! 🎉</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #1f1c2c; 
+            background: linear-gradient(135deg, #1f1c2c 0%, #3a3652 50%, #928dab 100%);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+            text-align: center;
+            position: relative;
+        }
+
+        /* Pure CSS Large Flower Rain */
+        .flower-shower {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .f {
+            position: absolute;
+            top: -100px;
+            font-size: 80px;
+            animation: fallDown linear infinite;
+        }
+
+        .f-1 { left: 10%; animation-duration: 8s; animation-delay: 0s; }
+        .f-2 { left: 25%; animation-duration: 11s; animation-delay: 2s; }
+        .f-3 { left: 40%; animation-duration: 9s; animation-delay: 1s; }
+        .f-4 { left: 55%; animation-duration: 12s; animation-delay: 3s; }
+        .f-5 { left: 70%; animation-duration: 10s; animation-delay: 0.5s; }
+        .f-6 { left: 85%; animation-duration: 11s; animation-delay: 1.5s; }
+        .f-7 { left: 95%; animation-duration: 13s; animation-delay: 2.5s; }
+
+        @keyframes fallDown {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(105vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* Full Screen Card Styling */
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            padding: 50px 40px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            max-width: 90%;
+            width: 90%;
+            min-height: 80vh;
+            z-index: 10;
+            animation: popIn 1s ease-out forwards;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            color: #ffde59;
+            text-shadow: 0 0 20px rgba(255, 222, 89, 0.6);
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #ff5757;
+            margin-bottom: 30px;
+        }
+
+        .message {
+            font-size: 1.5rem;
+            line-height: 1.9;
+            margin-bottom: 40px;
+            color: #f5f5f5;
+        }
+
+        .btn-music {
+            background: linear-gradient(45deg, #ff5757, #ffde59);
+            color: #1f1c2c;
+            border: none;
+            padding: 20px 45px;
+            font-size: 22px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 25px rgba(255, 87, 87, 0.6);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-music:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 30px rgba(255, 87, 87, 0.8);
+        }
+
+        @keyframes popIn {
+            0% { opacity: 0; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="flower-shower">
+        <div class="f f-1">🌹</div>
+        <div class="f f-2">🌸</div>
+        <div class="f f-3">🌹</div>
+        <div class="f f-4">💐</div>
+        <div class="f f-5">🌺</div>
+        <div class="f f-6">🌸</div>
+        <div class="f f-7">🌹</div>
+        <div class="f f-7">❤️</div>
+    </div>
+
+    <div class="card">
+        <div style="font-size: 80px; margin-bottom: 20px;">🎂🎉🍫</div>
+        <h1>Happy Birthday</h1>
+        <h2>Mere Bhai <b>mayank</b> 🥳</h2>
+        
+        <div class="message">
+            <p>Janamdin ki boht boht badhai ho bhai! ⚡</p>
+            <p style="margin-top: 20px;">Tu sirf mera dost nahi, balki mera <b>Param Mitra</b> aur bhai hai. Bhagwan kare tera yeh saal dhamakedar ho, aur tu jo chahe woh tujhe mile. Hamesha aise hi khush reh aur machate reh!</p>
+           <a href="https://www.instagram.com/mayank_yadu.1c_?igsh=MXJvYTg4YnlwOWo5bw==" target="_blank" style="text-decoration: none; margin-bottom: 15px;">
+    <button type="button" style="background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: white; border: none; padding: 12px 30px; font-size: 18px; font-weight: bold; border-radius: 50px; cursor: pointer; box-shadow: 0 4px 15px rgba(220, 39, 67, 0.4); display: flex; align-items: center; gap: 8px;">
+        📸 Visit Insta Profile
+    </button>
+</a>
+<br>
+<a href="https://www.instagram.com/shankar.yadav_07?igsh=MnV4dDg5eGFreDBh" target="_blank" style="text-decoration: none; margin-bottom: 15px;">
+    <button type="button" style="background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: white; border: none; padding: 12px 30px; font-size: 18px; font-weight: bold; border-radius: 50px; cursor: pointer; box-shadow: 0 4px 15px rgba(220, 39, 67, 0.4); display: flex; align-items: center; gap: 8px;">
+        📸 Visit Insta Profile
+    </button>
+</a>
+    
+            
+        </div>
+
+        <button class="btn-music" onclick="toggleMusic()">🎵 Play Birthday Song</button>
+    </div>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="my song.mp3" type="audio/ogg">
+        <source src="my song.mp3" type="audio/mp3">
+    </audio>
+
+    <script>
+        function toggleMusic() {
+            const music = document.getElementById('bg-music');
+            const btn = document.querySelector('.btn-music');
+            
+            if (music.paused) {
+                // Play logic with error handling
+                var playPromise = music.play();
+                
+                if (playPromise !== undefined) {
+                    playPromise.then(_ => {
+                        btn.innerHTML = "⏸️ Pause Music";
+                        btn.style.background = "linear-gradient(45deg, #28a745, #20c997)";
+                    }).catch(error => {
+                        console.log("Playback failed: " + error);
+                        alert("Browser ne music block kiya hai. Kripya page par kahin bhi ek baar click karein fir button dabayein!");
+                    });
+                }
+            } else {
+                music.pause();
+                btn.innerHTML = "🎵 Play Birthday Song";
+                btn.style.background = "linear-gradient(45deg, #ff5757, #ffde59)";
+            }
+        }
+    </script>
+</body>
+</html>
